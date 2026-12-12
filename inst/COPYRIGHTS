@@ -1,0 +1,339 @@
+Licensing of Rmxdat
+==================
+
+Original package code and documentation contributed by the Rmxdat
+author are licensed under the MIT license.
+
+Third-party datasets and any accompanying third-party materials
+retain their original licenses and notices. The package's MIT
+license does not replace those terms.
+
+Dataset-specific attribution, license information, and descriptions
+of modifications are recorded below and in dataset help pages.
+
+Dataset: pahmt_estatal
+---------------------
+
+Source institution: Auditoría Superior de la Federación (ASF)
+Audited institution: Secretaría de Bienestar
+Source report: Programa de Apoyo para el Bienestar de las Niñas
+y Niños, Hijos de Madres Trabajadoras
+Cuenta Pública: 2024
+Audit number: 295
+Audit identifier: 2024-0-20100-19-0295-2025
+Source page: 17
+Observation year: 2024
+
+Reuse basis: The source table is reproduced from an official ASF
+administrative report. Rmxdat relies on Article 14(VIII) of Mexico's
+Ley Federal del Derecho de Autor, which excludes administrative
+texts from copyright protection under that law. Rmxdat claims no
+exclusive rights over the reproduced source data.
+
+Legal reference:
+https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+
+Preparation: Preserved state names as published in the source, row order,
+numeric values, and amounts in thousands of Mexican pesos. Checked state
+uniqueness, missing values, and agreement with the published
+national totals. Added cve_ent and iso_3166_2 geographic codes.
+
+Rmxdat is an independent project. No endorsement by the source
+institution or affiliation is implied.
+
+Dataset: ppam_estatal
+--------------------
+
+Source institution: Secretaría de Bienestar
+Source report: Cuarto Informe Trimestral 2024: Programas de
+Subsidios del Ramo Administrativo 20-Bienestar
+Program: Programa Pensión para el Bienestar de las Personas
+Adultas Mayores
+Source table: Población Potencial, Objetivo y Atendida
+Source page: 18, including population definitions and table notes
+Observation year: 2024
+
+Source report:
+https://www.gob.mx/cms/uploads/attachment/file/969363/4toInfTrim2024.pdf
+
+Reuse basis: The source table is reproduced from an official
+Secretaría de Bienestar administrative report. Rmxdat relies on
+Article 14(VIII) of Mexico's Ley Federal del Derecho de Autor,
+which excludes administrative texts from copyright protection
+under that law. Rmxdat claims no exclusive rights over the
+reproduced source data.
+
+Legal reference:
+https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+
+Preparation: Preserved state names, row order, and numeric values,
+including served population counts exceeding target estimates in Michoacán
+and Zacatecas. Added cve_ent and iso_3166_2 geographic codes.
+
+Rmxdat is an independent project. No endorsement by the source
+institution or affiliation is implied.
+
+Dataset: ppd_estatal
+-------------------
+
+Source institution: Secretaría de Bienestar
+Source report: Cuarto Informe Trimestral 2024: Programas de
+Subsidios del Ramo Administrativo 20-Bienestar
+Program: Programa Pensión para el Bienestar de las Personas
+con Discapacidad Permanente
+Source table: Población Potencial, Objetivo y Atendida
+Source page: 30, including table notes
+Supporting pages: 29 (population definition), 31 (support descriptions)
+Table source: Unidad para la Atención de Grupos Prioritarios
+Observation year: 2024
+
+Source report:
+https://www.gob.mx/cms/uploads/attachment/file/969363/4toInfTrim2024.pdf
+
+Reuse basis: The source table is reproduced from an official
+Secretaría de Bienestar administrative report. Rmxdat relies on
+Article 14(VIII) of Mexico's Ley Federal del Derecho de Autor,
+which excludes administrative texts from copyright protection
+under that law. Rmxdat claims no exclusive rights over the
+reproduced source data.
+
+Legal reference:
+https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+
+Preparation: Manually transcribed the state table. Preserved state
+names, row order, and numeric values, including zero values for
+in-kind support. Added cve_ent and iso_3166_2 geographic codes.
+
+Rmxdat is an independent project. No endorsement by the source
+institution or affiliation is implied.
+
+Dataset: eic_estatal
+-------------------
+
+Source institution: Instituto Nacional de Estadística y Geografía
+(INEGI)
+Source program: Encuesta Intercensal 2025
+Source product: Principales resultados por localidad de 50 000
+y más habitantes
+Selected coverage: 32 state-level records and 10 source variables
+Observation year: 2025
+Downloaded: 2026-10-19
+
+Source page:
+https://www.inegi.org.mx/programas/eic/2025/#datos_abiertos
+
+Reuse terms: Términos de Libre Uso de la Información del INEGI.
+These terms permit copying, redistribution, adaptation, extraction,
+and commercial use, subject to the stated conditions, including
+source attribution, preservation of metadata when distributing
+copies, disclosure of transformations, and avoidance of implied
+INEGI endorsement.
+
+Terms:
+https://www.inegi.org.mx/inegi/terminos.html
+
+Preparation: Used an extract containing 32 state records and
+10 selected source variables. Converted column names to lowercase.
+Preserved state names, row order, numeric values, and missing values.
+Retained cve_ent as character to preserve leading zeros. Converted
+population counts, median age, and percentages to double. Added
+iso_3166_2 by matching INEGI state identifiers using the package's
+existing geographic mapping. The ISO mapping was previously checked
+against PCGN, Mexico: Toponymic Factfile, March 2025, pages 4–6,
+which cites ISO's Mexico entry:
+https://assets.publishing.service.gov.uk/media/67eaae480678ace40a7f27a4/Mexico_Toponymic_Factfile.pdf
+
+Checked structure, missing and blank values, unique state names
+and codes, numeric representation, permissible ranges, and
+consistency between age-group counts and population totals.
+Variable descriptions were adapted to state-level coverage using
+the data descriptor included in the INEGI download.
+
+The package author is responsible for variable selection and package
+preparation. Rmxdat is an independent project.
+No INEGI endorsement, sponsorship, or affiliation is implied.
+
+Dataset: poverty
+----------------
+
+Source institution: Instituto Nacional de Estadística y Geografía
+(INEGI)
+Source product: Pobreza Multidimensional (PM) 2024
+Source tables: Grupos de población; Ámbito rural y urbano
+Coverage: National estimates for Mexico
+Observation years: 2016, 2018, 2020, 2022, 2024
+Selected extract: 5 rows and 12 variables
+
+Source page:
+https://www.inegi.org.mx/desarrollosocial/pm/#tabulados
+
+INEGI's technical note attributes the 2024 estimates to INEGI
+calculations using ENIGH 2024 and the CONEVAL methodology,
+and the 2016–2022 estimates to CONEVAL poverty measurement.
+
+Technical note:
+INEGI, Pobreza Multidimensional 2024: Nota técnica
+https://www.inegi.org.mx/contenidos/desarrollosocial/pm/doc/pm_nota_tecnica_2024.pdf
+
+Historical source:
+CONEVAL, Anexo estadístico de pobreza 2022
+https://www.coneval.org.mx/Medicion/MP/Paginas/AE_pobreza_2022.aspx
+
+Reuse terms: Términos de Libre Uso de la Información del INEGI.
+These terms permit copying, redistribution, adaptation, extraction,
+and commercial use, subject to the stated conditions, including
+source attribution, preservation of metadata when distributing
+copies, disclosure of transformations, and avoidance of implied
+INEGI endorsement.
+
+Terms:
+https://www.inegi.org.mx/inegi/terminos.html
+
+Preparation: Used a CSV extract of selected INEGI tables. Preserved
+column names, row order, numeric values, and missing values. Converted
+anio to integer and percentage variables to double. Checked dimensions,
+column names, reference years, year uniqueness, numeric text,
+missing-value patterns, and percentage bounds. No rounding or
+imputation was applied.
+
+The package author is responsible for variable selection and package
+preparation. Rmxdat is an independent project.
+No INEGI endorsement, sponsorship, or affiliation is implied.
+
+
+Dataset: extreme_poverty
+------------------------
+
+Source institution: Instituto Nacional de Estadística y Geografía
+(INEGI)
+Source product: Pobreza Multidimensional (PM) 2024
+Source tables: Grupos de población; Ámbito rural y urbano
+Indicator: Población en situación de pobreza extrema
+Coverage: National estimates for Mexico
+Observation years: 2016, 2018, 2020, 2022, 2024
+Selected extract: 5 rows and 12 variables
+
+Source page:
+https://www.inegi.org.mx/desarrollosocial/pm/#tabulados
+
+INEGI's technical note attributes the 2024 estimates to INEGI
+calculations using ENIGH 2024 and the CONEVAL methodology,
+and the 2016–2022 estimates to CONEVAL poverty measurement.
+
+Technical note:
+INEGI, Pobreza Multidimensional 2024: Nota técnica
+https://www.inegi.org.mx/contenidos/desarrollosocial/pm/doc/pm_nota_tecnica_2024.pdf
+
+Historical source:
+CONEVAL, Anexo estadístico de pobreza 2022
+https://www.coneval.org.mx/Medicion/MP/Paginas/AE_pobreza_2022.aspx
+
+Reuse terms: Términos de Libre Uso de la Información del INEGI.
+Consult the terms for conditions governing reuse. Retain source
+attribution and relevant metadata, disclose transformations, and
+avoid implying INEGI endorsement.
+
+Terms:
+https://www.inegi.org.mx/inegi/terminos.html
+
+Preparation: Used a CSV extract of selected INEGI tables. Preserved
+column names, row order, numeric values, and missing values. Converted
+anio to integer and percentage variables to double. Checked dimensions,
+column names, reference years, year uniqueness, numeric text,
+missing-value patterns, and percentage bounds. No rounding or
+imputation was applied.
+
+The package author is responsible for variable selection and package
+preparation. Rmxdat is an independent project.
+No INEGI endorsement, sponsorship, or affiliation is implied.
+
+Dataset: health_service_access
+------------------------------
+
+Source institution: Instituto Nacional de Estadística y Geografía
+(INEGI)
+Source product: Pobreza Multidimensional (PM) 2024
+Source tables: Grupos de población; ámbito rural y urbano
+Indicator: Carencia por acceso a los servicios de salud
+Coverage: National estimates for Mexico
+Observation years: 2016, 2018, 2020, 2022, 2024
+Selected extract: 5 rows and 12 variables
+
+Source page:
+https://www.inegi.org.mx/desarrollosocial/pm/#tabulados
+
+INEGI's technical note attributes the 2024 estimates to INEGI
+calculations using ENIGH 2024 and the CONEVAL methodology,
+and the 2016–2022 estimates to CONEVAL poverty measurement.
+
+Technical note:
+INEGI, Pobreza Multidimensional 2024: Nota técnica
+https://www.inegi.org.mx/contenidos/desarrollosocial/pm/doc/pm_nota_tecnica_2024.pdf
+
+Historical source:
+CONEVAL, Anexo estadístico de pobreza 2022
+https://www.coneval.org.mx/Medicion/MP/Paginas/AE_pobreza_2022.aspx
+
+Reuse terms: Términos de Libre Uso de la Información del INEGI.
+Consult the terms for conditions governing reuse. Retain source
+attribution and relevant metadata, disclose transformations, and
+avoid implying INEGI endorsement.
+
+Terms:
+https://www.inegi.org.mx/inegi/terminos.html
+
+Preparation: Standardized age-group and Afrodescendant field names.
+Preserved row order, numeric values, and missing values. Converted
+anio to integer and percentage variables to double. Checked
+dimensions, column names, reference years, year uniqueness,
+numeric text, missing-value patterns, and percentage bounds.
+No rounding or imputation was applied.
+
+The package author is responsible for variable selection and package
+preparation. Rmxdat is an independent project.
+No INEGI endorsement, sponsorship, or affiliation is implied.
+
+Dataset: food_access_deprivation
+-------------------------------
+
+Source institution: Instituto Nacional de Estadística y Geografía
+(INEGI)
+Source product: Pobreza Multidimensional (PM) 2024
+Source tables: Grupos de población; ámbito rural y urbano
+Indicator: Carencia por acceso a la alimentación nutritiva y de calidad
+Coverage: National estimates for Mexico
+Observation years: 2016, 2018, 2020, 2022, 2024
+Selected extract: 5 rows and 15 variables
+
+Source page:
+https://www.inegi.org.mx/desarrollosocial/pm/#tabulados
+
+INEGI's technical note attributes the 2024 estimates to INEGI
+calculations using ENIGH 2024 and the CONEVAL methodology,
+and the 2016–2022 estimates to CONEVAL poverty measurement.
+
+Technical note:
+INEGI, Pobreza Multidimensional 2024: Nota técnica
+https://www.inegi.org.mx/contenidos/desarrollosocial/pm/doc/pm_nota_tecnica_2024.pdf
+
+Historical source:
+CONEVAL, Anexo estadístico de pobreza 2022
+https://www.coneval.org.mx/Medicion/MP/Paginas/AE_pobreza_2022.aspx
+
+Reuse terms: Términos de Libre Uso de la Información del INEGI.
+Consult the terms for conditions governing reuse. Retain source
+attribution and relevant metadata, disclose transformations, and
+avoid implying INEGI endorsement.
+
+Terms:
+https://www.inegi.org.mx/inegi/terminos.html
+
+Preparation: Preserved column names, row order, numeric values,
+and missing values. Converted anio to integer and percentage
+variables to double. Checked dimensions, column names, reference
+years, year uniqueness, numeric text, missing-value patterns,
+and percentage bounds. No rounding or imputation was applied.
+
+The package author is responsible for variable selection and package
+preparation. Rmxdat is an independent project.
+No INEGI endorsement, sponsorship, or affiliation is implied.
